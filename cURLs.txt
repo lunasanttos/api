@@ -1,0 +1,48 @@
+CATEGORIAS 
+
+# Listar Categorias 
+curl -X GET "http://localhost:3000/categories?_page=1&_limit=3"
+
+# Criar uma nova categoria 
+curl -X POST "http://localhost:3000/categories" \
+  -H "Content-Type: application/json" \
+  -d '{"name": "Eletrônicos"}
+
+# Editar categoria existente 
+curl -X PATCH "http://localhost:3000/categories/3" \
+  -H "Content-Type: application/json" \
+  -d '{"name": "Clothes"}'
+
+# Excluir categoria
+curl -X DELETE "http://localhost:3000/categories/3"
+
+
+PRODUTOS
+
+# Listar produtos
+curl -X GET "http://localhost:3000/products?_page=1&_limit=3&_sort=createdAt&_order=desc"
+
+# Listar produtos através do filtro por categoria
+curl -X GET "http://localhost:3000/products?categoryId=2"
+
+# Consultar detalhes de um produto específico
+curl -X GET "http://localhost:3000/products/4"
+
+# Criar um novo produto
+curl -X POST "http://localhost:3000/products" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "name": "Batom Vermelho Intenso",
+    "price": 39.90,
+    "shortDescription": "Batom matte de longa duração",
+    "categoryId": 1,
+    "createdAt": "2025-09-15"
+  }'
+
+# Editar um produto 
+curl -X PATCH "http://localhost:3000/products/6" \
+  -H "Content-Type: application/json" \
+  -d '{"price": 279.90}'
+
+# Excluir um produto
+curl -X DELETE "http://localhost:3000/products/6"

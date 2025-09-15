@@ -1,0 +1,66 @@
+{
+  "categories": [
+    {
+      "id": "1",
+      "name": "Beauty"
+    },
+    {
+      "id": "2",
+      "name": "Books"
+    },
+    {
+      "id": "3",
+      "name": "Clothing"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Base Boca Rosa",
+      "price": 90.99,
+      "shortDescription": "Base Matte para Peles Oleosas",
+      "categoryId": 1,
+      "createdAt": "2025-08-01"
+    },
+    {
+      "id": "2",
+      "name": "Corretivo Ruby Kiss",
+      "price": 48.5,
+      "shortDescription": "Corretivo Matte",
+      "categoryId": 1,
+      "createdAt": "2025-10-12"
+    },
+    {
+      "id": "3",
+      "name": "Livro: O Duque e Eu",
+      "price": 40,
+      "shortDescription": "Primeiro Livro do Book Bridgerton, onde conta a história da filha mais velha da família Bridgerton",
+      "categoryId": 2,
+      "createdAt": "2000-01-05"
+    },
+    {
+      "id": "4",
+      "name": "Livro: Dia a Dia com a Catequese 2026",
+      "price": 50,
+      "shortDescription": "Auxiliar os Catequistas no dia a dia",
+      "categoryId": 2,
+      "createdAt": "2025-05-23"
+    },
+    {
+      "id": "5",
+      "name": "Camiseta t-shirt Branca",
+      "price": 45,
+      "shortDescription": "Camiseta em algodão",
+      "categoryId": 3,
+      "createdAt": "2025-08-15"
+    },
+    {
+      "id": "6",
+      "name": "Calça Azul Wide-Leg",
+      "price": 299.98,
+      "shortDescription": "Pernas amplas que criam movimento e valoriza a postura com conforto e fluidez",
+      "categoryId": 3,
+      "createdAt": "2025-09-23"
+    }
+  ]
+}
